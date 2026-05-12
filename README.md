@@ -176,6 +176,6 @@ This project is useful as a portfolio piece because it demonstrates:
 - parallel execution
 - cross-browser improvements
 - more filters and detail page validations
-- 
+
 ## Author
 Patrycja Brodzik
