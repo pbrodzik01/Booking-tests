@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Booking Suite">
+    <test name="All Tests">
+        <classes>
+            <class name="tests.SearchTests"/>
+            <class name="tests.FilterAndSortTests"/>
+        </classes>
+    </test>
+</suite>
